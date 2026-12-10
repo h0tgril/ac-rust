@@ -1,0 +1,5 @@
+/target/
+/AC/
+/logs/
+/demos/
+.DS_Store
