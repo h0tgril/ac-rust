@@ -3,6 +3,7 @@ name = "ac-server"
 version = "1.3.0"
 edition = "2021"
 description = "Pure-Rust rewrite of the AssaultCube 1.3 dedicated game server"
+license-file = "LICENSE"
 
 [lib]
 name = "ac_server"
